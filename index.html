@@ -3,31 +3,274 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Emiliano Martínez | Profesional</title>
-<script>try{var t=localStorage.getItem("tema");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<title data-i18n="titulo.profesional">Emiliano Martínez | Profesional</title>
+<meta name="description" content="Portafolio de Emiliano Martínez Sandoval, desarrollador web." data-i18n-content="meta.descripcion">
+<script>document.documentElement.classList.add("js");try{var t=localStorage.getItem("tema");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0d1117">
+<link rel="canonical" href="https://emilianomartinez.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Emiliano Martínez">
+<meta property="og:title" content="Emiliano Martínez | Desarrollador">
+<meta property="og:description" content="Portafolio de Emiliano Martínez Sandoval, desarrollador web.">
+<meta property="og:url" content="https://emilianomartinez.dev/">
+<meta property="og:image" content="https://emilianomartinez.dev/img/og-imagen.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Emiliano Martínez Sandoval, desarrollador">
+<meta property="og:locale" content="es_MX">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <header class="site-header">
     <a class="logo" href="index.html">EM<span class="cursor">_</span></a>
-    <nav class="nav" aria-label="Principal">
-      <a href="index.html" aria-current="page">Profesional</a>
-      <a href="personal.html">Personal</a>
-      <a href="contacto.html">Contacto</a>
+    <nav class="nav" aria-label="Principal" data-i18n-label="nav.etiqueta">
+      <a href="index.html" aria-current="page" data-i18n="nav.profesional">Profesional</a>
+      <a href="contacto.html" data-i18n="nav.contacto">Contacto</a>
     </nav>
-    <button class="theme-toggle" type="button" aria-label="Cambiar tema">
-      <span class="icon-sun" aria-hidden="true">☀</span><span class="icon-moon" aria-hidden="true">☾</span>
-    </button>
+    <div class="acciones">
+      <button class="lang-toggle" type="button" aria-label="Change language to English" data-i18n-label="idioma.etiqueta">
+        <span class="lang-largo" data-i18n="idioma.largo">English</span><span class="lang-corto" data-i18n="idioma.corto">EN</span>
+      </button>
+      <button class="theme-toggle" type="button" aria-label="Cambiar tema" data-i18n-label="tema.etiqueta">
+        <span class="icon-sun" aria-hidden="true">☀</span><span class="icon-moon" aria-hidden="true">☾</span>
+      </button>
+    </div>
   </header>
 
-  <main class="page">
-    <h1>Emiliano Martínez</h1>
-    <p class="subtitle">Estudiante</p>
+  <main class="page page--larga">
+
+    <!-- ===== Inicio ===== -->
+    <section class="hero" id="inicio">
+      <div class="hero-contenido">
+        <h1 class="hero-nombre" data-escribir="hero">Emiliano Martínez Sandoval</h1>
+        <p class="hero-rol" data-escribir="hero" data-i18n="hero.rol">Desarrollador</p>
+        <a class="boton-hero" href="#proyectos">
+          <span data-i18n="hero.boton">Ver mi trabajo</span>
+          <svg class="boton-flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v14m0 0-6-6m6 6 6-6"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== 01 Sobre mí ===== -->
+    <section class="seccion" id="sobre-mi">
+      <h2 class="titulo-seccion">
+        <span class="titulo-num">01 //</span>
+        <span class="titulo-texto" data-escribir data-i18n="sobre.titulo">Sobre mí</span>
+      </h2>
+
+      <div class="about">
+        <div class="perfil">
+          <!-- Cuando tengas foto, cambia el <span> por: <img src="foto.jpg" alt="Emiliano Martínez"> -->
+          <div class="perfil-foto"><span aria-hidden="true">EM</span></div>
+          <p data-i18n="sobre.p1">Soy estudiante de Ingeniería en Sistemas y Seguridad Informática. Me gusta construir páginas interactivas y crear experiencias que sean agradables de usar.</p>
+          <p data-i18n="sobre.p2">Aprendo trabajando: todo lo nuevo que aprendo termina en mis proyectos.</p>
+        </div>
+
+        <div class="skills">
+          <h3 class="mini-titulo" data-i18n="sobre.tecnologias">Tecnologías que manejo</h3>
+          <ul class="tech">
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="" width="40" height="40">HTML</li>
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="" width="40" height="40">CSS</li>
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="" width="40" height="40">JavaScript</li>
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/php/php-original.svg" alt="" width="40" height="40">PHP</li>
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" alt="" width="40" height="40">Node.js</li>
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/express/express-original.svg" alt="" class="icono-oscuro" width="40" height="40">Express</li>
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/socketio/socketio-original.svg" alt="" class="icono-oscuro" width="40" height="40">Socket.IO</li>
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" alt="" width="40" height="40">Java</li>
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" alt="" width="40" height="40">MySQL</li>
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="" width="40" height="40">PostgreSQL</li>
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="" width="40" height="40">Git</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 02 Proyectos ===== -->
+    <section class="seccion" id="proyectos">
+      <h2 class="titulo-seccion">
+        <span class="titulo-num">02 //</span>
+        <span class="titulo-texto" data-escribir data-i18n="proyectos.titulo">Mis proyectos</span>
+      </h2>
+      <p class="seccion-intro" data-i18n="proyectos.intro">Lo que ya terminé y me sirvió de base para lo que sigue.</p>
+
+      <div class="proyectos">
+        <article class="proyecto">
+          <div class="ventana">
+            <div class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i></div>
+            <img src="img/proyectos/cursonet.webp" alt="Catálogo de cursos de CursoNet" data-i18n-alt="cursonet.alt" width="1200" height="750" loading="lazy">
+          </div>
+          <div class="proyecto-info">
+            <p class="proyecto-tipo" data-i18n="cursonet.tipo">Plataforma de cursos</p>
+            <h3>CursoNet</h3>
+            <p data-i18n="cursonet.desc">Plataforma de cursos en línea con roles, tareas y foro.</p>
+            <ul class="etiquetas"><li>PHP</li><li>MySQL</li><li>JavaScript</li></ul>
+            <div class="enlaces">
+              <button class="enlace enlace--mas" type="button" data-proyecto="cursonet" aria-haspopup="dialog"><span data-i18n="proyectos.mas">Ver más</span> +</button>
+              <a class="enlace" href="https://github.com/Emimarti123/CursoNet" target="_blank" rel="noopener" data-i18n="proyectos.ver">Ver código →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proyecto">
+          <div class="ventana">
+            <div class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i></div>
+            <img src="img/proyectos/dexipedia.webp" alt="Lista de Pokémon en Dexipedia" data-i18n-alt="dexipedia.alt" width="1200" height="750" loading="lazy">
+          </div>
+          <div class="proyecto-info">
+            <p class="proyecto-tipo" data-i18n="dexipedia.tipo">Consumo de API</p>
+            <h3>Dexipedia</h3>
+            <p data-i18n="dexipedia.desc">Pokédex que consume una API pública.</p>
+            <ul class="etiquetas"><li>PHP</li><li>API REST</li><li data-i18n="dexipedia.etiqueta">Caché</li></ul>
+            <div class="enlaces">
+              <button class="enlace enlace--mas" type="button" data-proyecto="dexipedia" aria-haspopup="dialog"><span data-i18n="proyectos.mas">Ver más</span> +</button>
+              <a class="enlace" href="https://github.com/Emimarti123/Practicas/tree/main/03-dexipedia" target="_blank" rel="noopener" data-i18n="proyectos.ver">Ver código →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proyecto">
+          <div class="ventana">
+            <div class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i></div>
+            <img src="img/proyectos/cotizador.webp" alt="Formulario del Cotizador Web" data-i18n-alt="cotizador.alt" width="1200" height="750" loading="lazy">
+          </div>
+          <div class="proyecto-info">
+            <p class="proyecto-tipo" data-i18n="cotizador.tipo">Calculadora web</p>
+            <h3>Cotizador Web</h3>
+            <p data-i18n="cotizador.desc">Calculadora de precios para páginas web.</p>
+            <ul class="etiquetas"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="enlaces">
+              <button class="enlace enlace--mas" type="button" data-proyecto="cotizador" aria-haspopup="dialog"><span data-i18n="proyectos.mas">Ver más</span> +</button>
+              <a class="enlace" href="https://github.com/Emimarti123/cotizador-web" target="_blank" rel="noopener" data-i18n="proyectos.ver">Ver código →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 03 Trabajando en ===== -->
+    <section class="seccion" id="trabajando">
+      <h2 class="titulo-seccion">
+        <span class="titulo-num">03 //</span>
+        <span class="titulo-texto" data-escribir data-i18n="trabajando.titulo">Trabajando en</span>
+      </h2>
+      <p class="seccion-intro" data-i18n="trabajando.intro">Proyectos que sigo construyendo ahora mismo.</p>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="ventana ventana--tarjeta">
+            <div class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i></div>
+            <img src="img/proyectos/mikyosho.webp" alt="Partida de Mikyosho entre dos ninjas" data-i18n-alt="mikyosho.alt" width="1200" height="750" loading="lazy">
+          </div>
+          <p class="estado"><span class="punto" aria-hidden="true"></span><span data-i18n="trabajando.estado">En desarrollo</span></p>
+          <h3>Mikyosho</h3>
+          <p data-i18n="mikyosho.desc">Juego de pelea 1 vs 1 en línea.</p>
+          <ul class="etiquetas"><li>Node.js</li><li>Socket.IO</li><li>Canvas</li><li data-i18n="mikyosho.etiqueta">Pruebas</li></ul>
+          <div class="enlaces">
+            <button class="enlace enlace--mas" type="button" data-proyecto="mikyosho" aria-haspopup="dialog"><span data-i18n="proyectos.mas">Ver más</span> +</button>
+            <a class="enlace enlace--demo" href="https://mikyosho.onrender.com/" target="_blank" rel="noopener" data-i18n="proyectos.demo">Jugar demo ↗</a>
+            <a class="enlace" href="https://github.com/Emimarti123/2playergame" target="_blank" rel="noopener" data-i18n="proyectos.ver">Ver código →</a>
+          </div>
+          <p class="nota-demo" data-i18n="proyectos.notademo">La primera carga puede tardar unos segundos.</p>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ventana ventana--tarjeta">
+            <div class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i></div>
+            <img src="img/proyectos/pibblepong.webp" alt="Menú principal de PibblePong" data-i18n-alt="pibblepong.alt" width="1200" height="750" loading="lazy">
+          </div>
+          <p class="estado"><span class="punto" aria-hidden="true"></span><span data-i18n="trabajando.estado">En desarrollo</span></p>
+          <h3>PibblePong</h3>
+          <p data-i18n="pibblepong.desc">Juego arcade estilo Pong.</p>
+          <ul class="etiquetas"><li>JavaScript</li><li>Express</li><li>MySQL</li></ul>
+          <div class="enlaces">
+            <button class="enlace enlace--mas" type="button" data-proyecto="pibblepong" aria-haspopup="dialog"><span data-i18n="proyectos.mas">Ver más</span> +</button>
+            <a class="enlace" href="https://github.com/Emimarti123/pibblepong" target="_blank" rel="noopener" data-i18n="proyectos.ver">Ver código →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 04 Trayectoria escolar ===== -->
+    <section class="seccion" id="trayectoria">
+      <h2 class="titulo-seccion">
+        <span class="titulo-num">04 //</span>
+        <span class="titulo-texto" data-escribir data-i18n="trayectoria.titulo">Trayectoria escolar</span>
+      </h2>
+
+      <ol class="linea-tiempo">
+        <li class="hito hito--actual">
+          <p class="hito-fecha">2024 — <span data-i18n="trayectoria.actualidad">Actualidad</span></p>
+          <h3 data-i18n="trayectoria.carrera">Ingeniería en Sistemas y Seguridad Informática</h3>
+          <p class="hito-lugar">Universidad Vasco de Quiroga</p>
+          <p class="hito-estado"><span class="punto" aria-hidden="true"></span><span data-i18n="trayectoria.encurso">En curso</span></p>
+        </li>
+        <li class="hito hito--terminado">
+          <p class="hito-fecha">2020 — 2023</p>
+          <h3 data-i18n="trayectoria.bachillerato">Bachillerato</h3>
+          <p class="hito-lugar">Colegio Primitivo y Nacional de San Nicolás de Hidalgo</p>
+          <p data-i18n="trayectoria.prepa">Preparatoria No. 1 de la Universidad Michoacana de San Nicolás de Hidalgo (UMSNH)</p>
+          <p class="hito-estado hito-estado--terminado"><span aria-hidden="true">✓</span><span data-i18n="trayectoria.terminado">Terminado</span></p>
+        </li>
+      </ol>
+    </section>
   </main>
 
+  <footer class="pie">
+    <a class="volver" href="#inicio" data-i18n="pie.volver">↑ Volver arriba</a>
+    <a class="pie-enlace" href="https://github.com/Emimarti123" target="_blank" rel="noopener">GitHub</a>
+    <p>EMILIANO MARTÍNEZ © 2026</p>
+  </footer>
+
+  <!-- ===== Ventana "Ver más" de cada proyecto (la llena detalle.js) ===== -->
+  <dialog class="detalle" aria-labelledby="detalle-titulo">
+    <div class="detalle-caja">
+      <header class="detalle-cabeza">
+        <div>
+          <p class="proyecto-tipo" id="detalle-tipo"></p>
+          <h2 id="detalle-titulo"></h2>
+        </div>
+        <button class="detalle-cerrar" type="button" aria-label="Cerrar" data-i18n-label="detalle.cerrar">✕</button>
+      </header>
+
+      <section class="galeria" aria-roledescription="carrusel" aria-label="Imágenes del proyecto" data-i18n-label="detalle.galeria">
+        <div class="ventana galeria-ventana">
+          <div class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i><span class="galeria-contador"></span></div>
+          <div class="galeria-marco">
+            <ul class="galeria-pista"></ul>
+            <button class="galeria-flecha galeria-flecha--ant" type="button" aria-label="Imagen anterior" data-i18n-label="detalle.anterior">‹</button>
+            <button class="galeria-flecha galeria-flecha--sig" type="button" aria-label="Imagen siguiente" data-i18n-label="detalle.siguiente">›</button>
+          </div>
+        </div>
+        <p class="galeria-pie" aria-live="polite"></p>
+        <div class="galeria-puntos"></div>
+      </section>
+
+      <div class="detalle-cuerpo">
+        <div class="detalle-texto"></div>
+        <ul class="etiquetas detalle-etiquetas"></ul>
+
+        <h3 class="mini-titulo detalle-subtitulo" data-i18n="detalle.retos">Retos y cómo los resolví</h3>
+        <ol class="retos"></ol>
+
+        <div class="enlaces detalle-enlaces">
+          <a class="enlace enlace--demo detalle-demo" href="#" target="_blank" rel="noopener" data-i18n="proyectos.demo">Jugar demo ↗</a>
+          <a class="enlace detalle-codigo" href="#" target="_blank" rel="noopener" data-i18n="proyectos.ver">Ver código →</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="traducciones.js"></script>
+  <script src="proyectos.js"></script>
   <script src="main.js"></script>
+  <script src="detalle.js"></script>
 </body>
 </html>
